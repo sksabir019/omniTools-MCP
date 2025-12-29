@@ -1,0 +1,41 @@
+{
+  "servers": {
+    "omnitools": {
+      "command": "node",
+      "args": ["/Users/sks/Documents/me/omniTools-MCP/dist/index.js"],
+      "env": {
+        "OPENWEATHER_API_KEY": "",
+        "NEWS_API_KEY": ""
+      }
+    }
+  }
+}
+
+// docker version
+// {
+//   "servers": {
+//     "omnitools": {
+//       "command": "docker",
+//       "args": [
+//         "run", "-i", "--rm",
+//         "-e", "OPENWEATHER_API_KEY=",
+//         "-e", "NEWS_API_KEY=",
+//         "shazam007/omnitools-mcp:latest"
+//       ]
+//     }
+//   }
+// }
+
+// using --env-file:
+// {
+//   "servers": {
+//     "omnitools": {
+//       "command": "docker",
+//       "args": [
+//         "run", "-i", "--rm",
+//         "--env-file", "/Users/sks/Documents/me/omniTools-MCP/.env",
+//         "shazam007/omnitools-mcp:latest"
+//       ]
+//     }
+//   }
+// }

@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start OmniTools MCP Server",
+      "type": "shell",
+      "command": "node",
+      "args": ["${workspaceFolder}/dist/index.js"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "Test OmniTools",
+      "type": "shell",
+      "command": "node",
+      "args": ["${workspaceFolder}/test-all.js"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build OmniTools",
+      "type": "npm",
+      "script": "build",
+      "problemMatcher": []
+    }
+  ]
+}
