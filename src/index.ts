@@ -29,7 +29,7 @@ logger.info("🚀 OmniTools MCP Server starting...");
 logger.info(`📝 Log level: ${process.env.LOG_LEVEL || "info"}`);
 
 // Create server instance
-const server = new Server(
+export const server = new Server(
   {
     name: "omnitools-mcp-server",
     version: "1.0.0",
@@ -554,7 +554,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
   };
 });
 
-server.setRequestHandler(CallToolRequestSchema, async (request) => {
+server.setRequestHandler(CallToolRequestSchema, async (request: any) => {
   const startTime = Date.now();
   const { name, arguments: args } = request.params;
   
@@ -703,7 +703,7 @@ server.setRequestHandler(ListResourcesRequestSchema, async () => {
   };
 });
 
-server.setRequestHandler(ReadResourceRequestSchema, async (request) => {
+server.setRequestHandler(ReadResourceRequestSchema, async (request: any) => {
   const { uri } = request.params;
   
   try {
@@ -825,7 +825,7 @@ server.setRequestHandler(ListPromptsRequestSchema, async () => {
   };
 });
 
-server.setRequestHandler(GetPromptRequestSchema, async (request) => {
+server.setRequestHandler(GetPromptRequestSchema, async (request: any) => {
   const { name, arguments: args } = request.params;
   
   switch (name) {

@@ -121,6 +121,8 @@ docker-compose up -d
 
 ➡️ **Full Docker Guide:** See [DOCKER_GUIDE.md](DOCKER_GUIDE.md) for advanced usage, publishing, and troubleshooting.
 
+➡️ **AWS Deployment:** See [AWS_DEPLOYMENT.md](AWS_DEPLOYMENT.md) for deploying to AWS and accessing via URL.
+
 ---
 
 ### Option 2: Local Development Setup
